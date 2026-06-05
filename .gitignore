@@ -12,6 +12,7 @@ Assets/TutorialInfo/
 Assets/GILD/
 Assets/Settings/
 Assets/Characters/
+Assets/Audio/
 *.csproj
 *.sln
 *.suo
