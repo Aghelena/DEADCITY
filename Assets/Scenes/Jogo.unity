@@ -9931,7 +9931,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7075472, g: 0.5619301, b: 0.21693665, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -89655,7 +89655,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Atirador
   alcanceTiro: 50
-  danoPorTiro: 3
+  danoPorTiro: 2
   intervaloTiro: 0.3
 --- !u!1001 &1076124883
 PrefabInstance:
@@ -133089,7 +133089,7 @@ GameObject:
   - component: {fileID: 1628407881}
   m_Layer: 0
   m_Name: Camera
-  m_TagString: Untagged
+  m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -133122,15 +133122,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraController
   alvo: {fileID: 1075651983}
-  offsetCabeca: {x: 0, y: 1.7, z: 0.1}
   distanciaMaxima: 5
   distanciaMinima: 0
   distanciaAtual: 3
   velocidadeScroll: 3
   sensibilidade: 3
-  suavidade: 10
+  suavidade: 30
   limiteVerticalCima: 80
   limiteVerticalBaixo: -30
+  offsetMiraX: 0.8
 --- !u!114 &1628407882
 MonoBehaviour:
   m_ObjectHideFlags: 0
