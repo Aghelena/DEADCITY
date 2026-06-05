@@ -39,13 +39,13 @@ O jogo foi inspirado na estética sombria de **The Last of Us**, com ambientaç�
 ## 📸 Screenshots
 
 ### 🏠 Menu Principal
-![Menu Principal](screenshots/menu.png)
+![Menu Principal](screenshots/Menu.png)
 
 ### 🏙️ Gameplay — Cidade Noturna
-![Gameplay 1](screenshots/gameplay1.png)
+![Gameplay 1](screenshots/jogo1.png)
 
 ### 🧟 Zumbis Atacando
-![Gameplay 2](screenshots/gameplay2.png)
+![Gameplay 2](screenshots/jogo2.png)
 
 ---
 
