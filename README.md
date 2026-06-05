@@ -44,9 +44,11 @@ O jogo foi inspirado na estética sombria de **The Last of Us**, com ambientaç�
 ### 🏙️ Gameplay — Cidade Noturna
 ![Gameplay 1](screenshots/jogo1.png)
 
-### 🧟 Zumbis Atacando
-![Gameplay 2](screenshots/jogo2.png)
+### 🧟 Zumbis Atacando - 1 pessoa
+![Gameplay 2](screenshots/jogo.png)
 
+### 🧟 Zumbis Atacando - 3 pessoa
+![Gameplay 2](screenshots/jogo2.png)
 ---
 
 ## ⚙️ Funcionalidades Desenvolvidas
@@ -80,8 +82,6 @@ void Update()
     }
 }
 ```
-
-![Zumbis perseguindo o player](screenshots/gameplay2.png)
 
 ---
 
@@ -124,9 +124,6 @@ void Atirar()
     }
 }
 ```
-
-![Sistema de tiro](screenshots/gameplay1.png)
-
 ---
 
 ## 🗂️ Estrutura do Projeto
