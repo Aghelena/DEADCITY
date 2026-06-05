@@ -1,0 +1,19 @@
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+Assets/NewPunch/
+Assets/Versatile Studio Assets/
+Assets/TextMesh Pro/
+Assets/TutorialInfo/
+Assets/GILD/
+Assets/Settings/
+Assets/Characters/
+*.csproj
+*.sln
+*.suo
+.vs/
+.idea/
