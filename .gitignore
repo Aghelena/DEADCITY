@@ -16,5 +16,8 @@ Assets/Audio/
 *.csproj
 *.sln
 *.suo
+*.mp4
+*.mov
+*.avi
 .vs/
 .idea/
